@@ -8,14 +8,22 @@ Install pytests
 Pytests example 1:  test using `try`
 
 `def test_verbose_raises():
+
     try:
+
         raise ValueError('I am a graceful failure')
+
     except ValueError:
+
         assert True, 'what a graceful failure!'
+
     except:
+
         assert False, 'this is not the graceful failure you were looking for'
+
     else:
-        assert False, 'success is just another form of failure'
+
+        assert False, 'success is just another form of failure
 
 
 
@@ -39,6 +47,5 @@ To show list of slowest 10 steps in the run
 
 
 for more commands and examples please visit: https://media.readthedocs.org/pdf/pytest/latest/pytest.pdf 
-
 
 
