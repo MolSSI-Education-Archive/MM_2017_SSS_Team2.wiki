@@ -7,4 +7,14 @@ Aborting
 
 then you can force pull down from the origin with this command:
 
-git reset --hard origin/master
+`git reset --hard origin/master`
+
+Add new remote
+
+1. `git remote add origin https://github.com/octocat/Spoon-Knife`
+
+
+2. `git remote`
+
+
+
