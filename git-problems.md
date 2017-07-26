@@ -1,4 +1,3 @@
-"""
 If you're having problems pulling down the repository into your local directory from the cloud and are getting a variant of this error:
 
 error: Your local changes to the following files would be overwritten by merge:
@@ -9,4 +8,3 @@ Aborting
 then you can force pull down from the origin with this command:
 
 git reset --hard origin/master
-"""
